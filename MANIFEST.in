@@ -1,0 +1,4 @@
+include README.md CONTRIBUTING.md
+include requirements*.txt panel.py *.command
+recursive-include docs *.md
+recursive-include tests *.py

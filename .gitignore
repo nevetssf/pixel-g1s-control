@@ -1,0 +1,32 @@
+# Environments and local settings
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python caches and test reports
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage*
+htmlcov/
+
+# Builds and local Bluetooth research
+build/
+dist/
+*.egg-info/
+*.whl
+/pixel-g1s*.zip
+.research/
+/scan
+*.btsnoop
+*.pcap
+*.pcapng
+*.log
